@@ -2,6 +2,7 @@
 
 ## About Me
 I'm a very-very beginner software and web developer with a passion for building web applications and learning new technologies. I am proficient in various programming languages and tools. And this year I plan to take an industrial instrumentation education. Chiyo. If you want to see my hidden project, contact me.
+Old website https://mocateaja.vercel.app/
 
 ## Technologies & Tools
 
